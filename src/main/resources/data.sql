@@ -1,0 +1,11 @@
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Billete', 1000, 2);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Billete', 500, 5);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Billete', 200, 10);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Billete', 100, 20);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Billete', 50, 30);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Billete', 20, 40);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Moneda', 10, 50);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Moneda', 5, 100);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Moneda', 2, 200);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Moneda', 1, 300);
+INSERT INTO denomination (tipo, denominacion, cantidad) VALUES ('Moneda', 0.5, 100);
